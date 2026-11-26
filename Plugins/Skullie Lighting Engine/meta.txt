@@ -1,0 +1,4 @@
+Name      = Skullie Lighting Engine
+Version   = 1.0
+Requires  = Chasm Graphics and UI
+Credits   = Azeler
